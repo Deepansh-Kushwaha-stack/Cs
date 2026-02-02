@@ -1,0 +1,7 @@
+C:\Users\deepa\source\repos\WebApplication2\bin\Release\net10.0\publish\WebApplication2.exe
+C:\Users\deepa\source\repos\WebApplication2\bin\Release\net10.0\publish\appsettings.Development.json
+C:\Users\deepa\source\repos\WebApplication2\bin\Release\net10.0\publish\appsettings.json
+C:\Users\deepa\source\repos\WebApplication2\bin\Release\net10.0\publish\WebApplication2.dll
+C:\Users\deepa\source\repos\WebApplication2\bin\Release\net10.0\publish\WebApplication2.deps.json
+C:\Users\deepa\source\repos\WebApplication2\bin\Release\net10.0\publish\WebApplication2.runtimeconfig.json
+C:\Users\deepa\source\repos\WebApplication2\bin\Release\net10.0\publish\WebApplication2.pdb
